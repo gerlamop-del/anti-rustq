@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Анти-официалка движения Раст</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#22231f;--panel:#2e2f2a;--rust:#c9441f;--haz:#e8b923;--text:#ece8dc;--muted:#aaa697;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#22231f}}
+:root[data-theme="dark"]{--bg:#22231f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.1rem/1.5 "Roboto Condensed","Arial Narrow",system-ui,sans-serif}
+h1,h2,.q-big{font-family:"Russo One","Arial Black",Impact,sans-serif;font-weight:400}
+.wrap{max-width:980px;margin:0 auto;padding:0 1.2rem}
+.hero{display:grid;gap:1.5rem;align-items:center;padding:2.5rem 0 2rem}
+@media (min-width:760px){.hero{grid-template-columns:1.1fr .9fr}}
+h1{margin:0 0 1rem;font-size:clamp(2rem,7vw,3.4rem);line-height:1.3}
+h1 span{background:var(--rust);color:#fff;padding:.02em .22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{margin:0 0 .8rem;color:var(--muted);max-width:34ch}
+.who{margin:0;font-weight:700}
+.pugbtn{background:none;border:0;padding:0;cursor:pointer;justify-self:center;width:min(92vw,440px)}
+.pugbtn:focus-visible{outline:3px solid var(--haz);outline-offset:4px}
+.pugbtn svg{display:block;width:100%;height:auto;overflow:visible}
+.bob{animation:bob 1.4s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-5px)}}
+.gun{transition:transform .06s}
+.flash{opacity:0}
+.fire .flash{opacity:1}
+.fire .gun{transform:translateX(-10px)}
+.count{margin:.4rem 0 0;text-align:center;color:var(--muted);font-size:.95rem}
+.haz{height:14px;background:repeating-linear-gradient(-45deg,var(--haz) 0 14px,#111 14px 28px)}
+section{padding:2.6rem 0}
+h2{margin:0 0 1.4rem;font-size:clamp(1.5rem,5vw,2.1rem)}
+.q-big{margin:0 0 .4rem;font-size:clamp(1.4rem,5vw,2.2rem);line-height:1.3;border-left:8px solid var(--rust);padding-left:1rem;max-width:26ch}
+.by{margin:0 0 2rem 1.9rem;color:var(--haz);font-weight:700}
+.quotes{display:grid;gap:1.4rem;margin:0;padding:0;list-style:none}
+@media (min-width:760px){.quotes{grid-template-columns:1fr 1fr;gap:1.6rem 3rem}}
+.quotes blockquote{margin:0;border-left:3px solid #55564c;padding-left:1rem}
+.quotes cite{display:block;margin-top:.3rem;color:var(--muted);font-size:.95rem;font-style:normal}
+.rules{margin:0;padding:0;list-style:none;display:grid;gap:.9rem;counter-reset:r}
+.rules li{counter-increment:r;padding-left:3.4rem;position:relative}
+.rules li::before{content:"Ст. " counter(r);position:absolute;left:0;top:0;color:var(--haz);font-weight:700}
+.join{background:var(--panel)}
+.form{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+input{font:inherit;color:var(--text);background:#191a17;border:2px solid #55564c;padding:.7rem .9rem;min-width:0;flex:1 1 200px}
+input:focus-visible{outline:3px solid var(--haz);outline-offset:2px}
+.btn{font:inherit;font-weight:700;background:var(--rust);color:#fff;border:0;padding:.75rem 1.3rem;cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--haz);outline-offset:3px}
+.card{border:3px dashed var(--haz);padding:1rem 1.2rem;max-width:460px}
+.card p{margin:.2rem 0}
+.card b{font-family:"Russo One","Arial Black",sans-serif;font-weight:400;font-size:1.4rem;word-break:break-word}
+.crew{margin:0;padding:0;list-style:none;display:grid;gap:.8rem}.crew li{border-left:8px solid var(--haz);padding-left:1rem}.crew b{font-family:"Russo One","Arial Black",sans-serif;font-weight:400;font-size:1.3rem}
+footer{padding:1.6rem 0 2.4rem;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.bob{animation:none}}
+</style>
+</head>
+<body>
+<header class="wrap hero">
+  <div>
+    <h1><span>Анти-официалка</span> <span>движения Раст</span></h1>
+    <p class="lead">Неофициально, без лицензии и под присмотром мопса с калашом.</p>
+    <p class="who">Основатель и главный мопсовод: Али Впопкин</p>
+  </div>
+  <div>
+    <button class="pugbtn" id="pug" type="button" aria-label="Выстрелить в воздух">
+      <svg viewBox="0 0 400 320" role="img" aria-label="Мопс в ведре на голове с калашом">
+        <ellipse cx="190" cy="308" rx="110" ry="9" fill="#000" opacity=".4"/>
+        <g class="bob">
+          <rect x="140" y="278" width="34" height="30" rx="14" fill="#d9b382"/>
+          <rect x="200" y="278" width="34" height="30" rx="14" fill="#d9b382"/>
+          <ellipse cx="187" cy="250" rx="72" ry="56" fill="#d9b382"/>
+          <ellipse cx="187" cy="262" rx="44" ry="34" fill="#f0dcb8"/>
+          <path d="M117 90 C91 84 83 124 103 144 C117 136 123 112 125 96Z" fill="#3a2c2e"/>
+          <path d="M257 90 C283 84 291 124 271 144 C257 136 251 112 249 96Z" fill="#3a2c2e"/>
+          <ellipse cx="187" cy="122" rx="68" ry="58" fill="#d9b382"/>
+          <path d="M122 52 L252 52 L266 96 L108 96Z" fill="#6b6f73"/>
+          <path d="M136 58 l8 30 M176 56 l-4 34 M214 58 l6 32" stroke="#c9441f" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+          <rect x="102" y="92" width="170" height="12" rx="6" fill="#55595c"/>
+          <ellipse cx="187" cy="142" rx="40" ry="29" fill="#4a3b3d"/>
+          <ellipse cx="187" cy="132" rx="14" ry="9" fill="#120c0e"/>
+          <path d="M187 140 v6 M169 148 q18 12 36 0" stroke="#120c0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <ellipse cx="160" cy="116" rx="19" ry="14" fill="#0f0f12"/><ellipse cx="214" cy="116" rx="19" ry="14" fill="#0f0f12"/>
+          <path d="M179 114 h16" stroke="#0f0f12" stroke-width="4"/>
+          <path d="M150 111 l12 -3 M204 111 l12 -3" stroke="#fff" stroke-width="3" opacity=".5" stroke-linecap="round"/>
+          <g class="gun">
+            <polygon points="78,212 128,218 128,242 86,250" fill="#8a4b22"/>
+            <rect x="126" y="214" width="92" height="26" fill="#2a2a2a"/>
+            <rect x="216" y="216" width="56" height="22" fill="#8a4b22"/>
+            <rect x="216" y="220" width="110" height="8" fill="#333"/>
+            <rect x="310" y="213" width="5" height="8" fill="#333"/>
+            <polygon points="154,240 180,240 184,268 168,298 148,294 160,266" fill="#2a2a2a"/>
+            <polygon points="132,240 150,240 148,266 130,266" fill="#2a2a2a"/>
+            <polygon class="flash" points="326,224 340,212 342,200 352,214 368,208 360,222 374,228 358,230 362,244 348,234 340,246 338,232" fill="#ffd23c" stroke="#c9441f" stroke-width="3"/>
+            <circle cx="136" cy="244" r="14" fill="#d9b382"/><circle cx="244" cy="232" r="14" fill="#d9b382"/>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <p class="count" id="count">Нажми на мопса: выстрелов в воздух 0</p>
+  </div>
+</header>
+<div class="haz"></div>
+
+<section class="wrap" aria-labelledby="q">
+  <h2 id="q">Слова основателя</h2>
+  <p class="q-big">«Я вышел из дома голый и с камнем. Вернулся голый и без камня. Это и есть Раст.»</p>
+  <p class="by">Али Впопкин</p>
+  <ul class="quotes">
+    <li><blockquote>«Мопс с калашом — это не оружие, это аргумент.»<cite>Али Впопкин</cite></blockquote></li>
+    <li><blockquote>«Если тебе машут и кричат „дружба“, готовь рюкзак: он уже не твой.»<cite>Али Впопкин</cite></blockquote></li>
+    <li><blockquote>«Лучший бункер тот, про который никто не знает. Второй лучший тот, который я уже вскрыл.»<cite>Али Впопкин</cite></blockquote></li>
+    <li><blockquote>«Первое правило Раста: не строй дверь из дерева. Второе правило: ты построишь дверь из дерева.»<cite>Али Впопкин</cite></blockquote></li>
+    <li><blockquote>«Я не ворую. Я перераспределяю лут.»<cite>Али Впопкин</cite></blockquote></li>
+  </ul>
+</section>
+
+<div class="haz"></div>
+<section class="wrap" aria-labelledby="r">
+  <h2 id="r">Устав движения</h2>
+  <ol class="rules">
+    <li>Мопс с калашом всегда прав, даже когда промахнулся.</li>
+    <li>Дверь из дерева — не дверь, а вежливая просьба не заходить.</li>
+    <li>Чужой бункер — это гостеприимство, до которого ты дошёл первым.</li>
+    <li>Камень — валюта, друг и оружие. Береги камень.</li>
+    <li>Кто не ест огурец, того мопс строго осуждает взглядом из-под ведра.</li>
+    <li>Главный тут мопс Али. Кто не слушает, тот режет огурцы на салат для всего движения.</li>
+  </ol>
+</section>
+
+<div class="join">
+  <section class="wrap" aria-labelledby="j">
+    <h2 id="j">Вступить в движение</h2>
+    <div class="form">
+      <input id="name" type="text" placeholder="Ваше имя" autocomplete="off" aria-label="Ваше имя">
+      <button class="btn" id="get" type="button">Получить удостоверение</button>
+    </div>
+    <div class="card" id="card" hidden>
+      <p>Удостоверение № <span id="num"></span></p>
+      <p><b id="nm"></b></p>
+      <p>Должность: <span id="rank"></span></p>
+      <p>Подпись: Али Впопкин</p>
+    </div>
+  </section>
+</div>
+
+<div class="haz"></div>
+<section class="wrap" aria-labelledby="c">
+  <h2 id="c">Верные соратники</h2>
+  <ul class="crew">
+    <li><b>Саня</b><br>Мопс-огурец</li>
+    <li><b>Тимофей</b><br>Баклажан</li>
+    <li><b>Артём</b><br>Баклажан</li>
+    <li><b>Дима</b><br>Туалет</li>
+  </ul>
+</section>
+
+<footer class="wrap">
+  Фан-сайт. Не связан с Facepunch Studios и игрой Rust, одобрения не получал и не просил. Мопсы вымышленные, калаши игровые.
+</footer>
+
+<script>
+(function(){
+  var pug=document.getElementById('pug'),cnt=document.getElementById('count'),n=0,t;
+  pug.addEventListener('click',function(){
+    n++;cnt.textContent='Нажми на мопса: выстрелов в воздух '+n;
+    pug.classList.add('fire');clearTimeout(t);t=setTimeout(function(){pug.classList.remove('fire');},110);
+  });
+  var ranks=['Голый с камнем','Хранитель деревянной двери','Мастер бега по кустам','Ночной перераспределитель лута','Командир ведра на голове'];
+  document.getElementById('get').addEventListener('click',function(){
+    var v=document.getElementById('name').value.trim()||'Безымянный голыш';
+    document.getElementById('nm').textContent=v;
+    document.getElementById('num').textContent='R-'+(1000+Math.floor(Math.random()*9000));
+    document.getElementById('rank').textContent=ranks[Math.floor(Math.random()*ranks.length)];
+    document.getElementById('card').hidden=false;
+  });
+})();
+</script>
+</body>
+</html>
